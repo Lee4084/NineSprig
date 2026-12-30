@@ -10,6 +10,8 @@ struct SettingsView: View {
                 Postcard(row:2) { Text("NineSprig").titleFont(24).padding(.bottom,28) }
                 if !privacy {
                     VStack(spacing:0) {
+                        toggle("Background music",\.music)
+                        Divider()
                         toggle("Sound effects",\.sound)
                         if s.hasHaptics {
                             Divider()

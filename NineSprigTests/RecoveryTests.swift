@@ -76,3 +76,33 @@ struct RecoveryTests {
         #expect(Day.slot("2026-01-01") == Day.slot("2025-12-02"))
     }
 }
+
+@MainActor
+struct MusicPreferenceTests {
+    @Test func independentAudioSwitches() throws {
+        let directory = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
+        defer { try? FileManager.default.removeItem(at: directory) }
+        let store = Storage(url: directory.appending(path: "profile.json"))
+        var fresh = try store.load()
+        #expect(fresh.music)
+        fresh.sound = false
+        try store.write(fresh)
+        #expect(try store.load().music)
+
+        // Simulate a pre-music install with saved progress and all sound muted.
+        fresh.cleared["J001"] = Date()
+        var legacy = try #require(JSONSerialization.jsonObject(with: JSONEncoder().encode(fresh)) as? [String:Any])
+        legacy.removeValue(forKey: "musicPreference")
+        try JSONSerialization.data(withJSONObject: legacy).write(to: store.url)
+        var upgraded = try store.load()
+        #expect(!upgraded.music && !upgraded.sound)
+        #expect(upgraded.cleared.count == 1)
+        upgraded.sound = true
+        try store.write(upgraded)
+        #expect(try !store.load().music)
+        upgraded.music = true
+        try store.write(upgraded)
+        #expect(try store.load().music)
+        #expect(try store.load().sound)
+    }
+}

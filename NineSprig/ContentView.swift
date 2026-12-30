@@ -48,6 +48,9 @@ struct GameRoot: View {
             }
         }
         .environment(s).environment(\.locale,Locale(identifier:"en_US"))
+        #if os(iOS)
+        .modifier(BackgroundMusic(enabled: s.profile.music && !s.failedRead))
+        #endif
         .environment(\.layoutDirection,.leftToRight)
         .dynamicTypeSize(...DynamicTypeSize.accessibility2)
         .buttonStyle(Press(disableMotion:s.profile.less)).foregroundStyle(Color.text).ui()

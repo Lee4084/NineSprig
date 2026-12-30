@@ -103,6 +103,15 @@ enum Reward: String, CaseIterable, Codable {
 }
 struct Profile: Codable {
     var sound = true, haptics = true, less = false
+    private var musicPreference: Bool? = true
+    var music: Bool {
+        get { musicPreference ?? true }
+        set { musicPreference = newValue }
+    }
+    mutating func migrateAudioSettings() {
+        // Older versions had only one sound switch. Preserve a muted install.
+        if musicPreference == nil { musicPreference = sound }
+    }
     var back = Reward.classic
     var seen = Set<Mode>()
     var next = [Mode:Int]()
@@ -207,6 +216,7 @@ struct Storage {
               profile.scores.values.allSatisfy({ $0.clean >= 0 && $0.clean <= $0.solved &&
                   $0.solved <= $0.attempts && $0.attempts < Int.max / Mode.allCases.count }),
               profile.next.values.allSatisfy({ $0 >= 0 }) else { throw CocoaError(.fileReadCorruptFile) }
+        profile.migrateAudioSettings()
         return profile
     }
     func write(_ profile: Profile) throws {
