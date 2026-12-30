@@ -1,0 +1,6859 @@
+{
+  "version": "0.4-R1",
+  "modes": {
+    "M": "Mini Melds",
+    "F": "Make 15",
+    "U": "Up or Down",
+    "L": "Three Lanes",
+    "H": "Hidden Card",
+    "W": "One Swap",
+    "T": "Triple Challenge"
+  },
+  "journey": [
+    {
+      "id": "J001",
+      "mode": "M",
+      "tier": 1,
+      "cards": [
+        "H5",
+        "C4",
+        "D6",
+        "H6",
+        "D7",
+        "C5",
+        "H4",
+        "C3",
+        "D5"
+      ],
+      "example": [
+        [
+          "H4",
+          "H5",
+          "H6"
+        ],
+        [
+          "C3",
+          "C4",
+          "C5"
+        ],
+        [
+          "D5",
+          "D6",
+          "D7"
+        ]
+      ],
+      "validTriples": 4,
+      "solutions": 1
+    },
+    {
+      "id": "J002",
+      "mode": "M",
+      "tier": 1,
+      "cards": [
+        "D7",
+        "D5",
+        "D6",
+        "H5",
+        "H6",
+        "S3",
+        "H7",
+        "C3",
+        "D3"
+      ],
+      "example": [
+        [
+          "H5",
+          "H6",
+          "H7"
+        ],
+        [
+          "S3",
+          "C3",
+          "D3"
+        ],
+        [
+          "D5",
+          "D6",
+          "D7"
+        ]
+      ],
+      "validTriples": 3,
+      "solutions": 1
+    },
+    {
+      "id": "J003",
+      "mode": "M",
+      "tier": 1,
+      "cards": [
+        "S9",
+        "C9",
+        "H3",
+        "H1",
+        "H5",
+        "H2",
+        "D5",
+        "C5",
+        "H9"
+      ],
+      "example": [
+        [
+          "S9",
+          "H9",
+          "C9"
+        ],
+        [
+          "H5",
+          "C5",
+          "D5"
+        ],
+        [
+          "H1",
+          "H2",
+          "H3"
+        ]
+      ],
+      "validTriples": 3,
+      "solutions": 1
+    },
+    {
+      "id": "J004",
+      "mode": "M",
+      "tier": 1,
+      "cards": [
+        "C10",
+        "D3",
+        "C5",
+        "D10",
+        "D5",
+        "S5",
+        "S3",
+        "C3",
+        "H10"
+      ],
+      "example": [
+        [
+          "S3",
+          "C3",
+          "D3"
+        ],
+        [
+          "H10",
+          "C10",
+          "D10"
+        ],
+        [
+          "S5",
+          "C5",
+          "D5"
+        ]
+      ],
+      "validTriples": 3,
+      "solutions": 1
+    },
+    {
+      "id": "J005",
+      "mode": "M",
+      "tier": 1,
+      "cards": [
+        "S6",
+        "H3",
+        "H9",
+        "S5",
+        "H8",
+        "H2",
+        "S7",
+        "H10",
+        "H4"
+      ],
+      "example": [
+        [
+          "H2",
+          "H3",
+          "H4"
+        ],
+        [
+          "S5",
+          "S6",
+          "S7"
+        ],
+        [
+          "H8",
+          "H9",
+          "H10"
+        ]
+      ],
+      "validTriples": 3,
+      "solutions": 1
+    },
+    {
+      "id": "J006",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "H7",
+        "C4",
+        "S6",
+        "H6",
+        "H5",
+        "C5",
+        "S8",
+        "C6",
+        "S7"
+      ],
+      "example": [
+        [
+          "C4",
+          "C5",
+          "C6"
+        ],
+        [
+          "S6",
+          "S7",
+          "S8"
+        ],
+        [
+          "H5",
+          "H6",
+          "H7"
+        ]
+      ],
+      "validTriples": 4,
+      "solutions": 1
+    },
+    {
+      "id": "J007",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "C9",
+        "H4",
+        "H6",
+        "H7",
+        "H3",
+        "H8",
+        "H9",
+        "S9",
+        "H2"
+      ],
+      "example": [
+        [
+          "H2",
+          "H3",
+          "H4"
+        ],
+        [
+          "H6",
+          "H7",
+          "H8"
+        ],
+        [
+          "S9",
+          "H9",
+          "C9"
+        ]
+      ],
+      "validTriples": 4,
+      "solutions": 1
+    },
+    {
+      "id": "J008",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "S6",
+        "S3",
+        "S5",
+        "D1",
+        "C1",
+        "S4",
+        "S7",
+        "S1",
+        "S2"
+      ],
+      "example": [
+        [
+          "S1",
+          "C1",
+          "D1"
+        ],
+        [
+          "S5",
+          "S6",
+          "S7"
+        ],
+        [
+          "S2",
+          "S3",
+          "S4"
+        ]
+      ],
+      "validTriples": 6,
+      "solutions": 1
+    },
+    {
+      "id": "J009",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "C1",
+        "C7",
+        "H1",
+        "S9",
+        "S10",
+        "S8",
+        "S1",
+        "S7",
+        "H7"
+      ],
+      "example": [
+        [
+          "S8",
+          "S9",
+          "S10"
+        ],
+        [
+          "S1",
+          "H1",
+          "C1"
+        ],
+        [
+          "S7",
+          "H7",
+          "C7"
+        ]
+      ],
+      "validTriples": 4,
+      "solutions": 1
+    },
+    {
+      "id": "J010",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "H8",
+        "C3",
+        "H6",
+        "D3",
+        "H7",
+        "D5",
+        "S3",
+        "S5",
+        "H5"
+      ],
+      "example": [
+        [
+          "H6",
+          "H7",
+          "H8"
+        ],
+        [
+          "S3",
+          "C3",
+          "D3"
+        ],
+        [
+          "S5",
+          "H5",
+          "D5"
+        ]
+      ],
+      "validTriples": 4,
+      "solutions": 1
+    },
+    {
+      "id": "J011",
+      "mode": "M",
+      "tier": 3,
+      "cards": [
+        "D4",
+        "C3",
+        "D7",
+        "D3",
+        "D6",
+        "C7",
+        "S7",
+        "D5",
+        "H3"
+      ],
+      "example": [
+        [
+          "D4",
+          "D5",
+          "D6"
+        ],
+        [
+          "H3",
+          "C3",
+          "D3"
+        ],
+        [
+          "S7",
+          "C7",
+          "D7"
+        ]
+      ],
+      "validTriples": 5,
+      "solutions": 1
+    },
+    {
+      "id": "J012",
+      "mode": "M",
+      "tier": 3,
+      "cards": [
+        "C3",
+        "C4",
+        "H5",
+        "H4",
+        "C2",
+        "D5",
+        "H3",
+        "D6",
+        "D4"
+      ],
+      "example": [
+        [
+          "C2",
+          "C3",
+          "C4"
+        ],
+        [
+          "D4",
+          "D5",
+          "D6"
+        ],
+        [
+          "H3",
+          "H4",
+          "H5"
+        ]
+      ],
+      "validTriples": 4,
+      "solutions": 1
+    },
+    {
+      "id": "J013",
+      "mode": "M",
+      "tier": 3,
+      "cards": [
+        "C1",
+        "S8",
+        "C2",
+        "H1",
+        "H8",
+        "D1",
+        "C8",
+        "C3",
+        "S1"
+      ],
+      "example": [
+        [
+          "S8",
+          "H8",
+          "C8"
+        ],
+        [
+          "S1",
+          "H1",
+          "D1"
+        ],
+        [
+          "C1",
+          "C2",
+          "C3"
+        ]
+      ],
+      "validTriples": 6,
+      "solutions": 1
+    },
+    {
+      "id": "J014",
+      "mode": "M",
+      "tier": 3,
+      "cards": [
+        "H3",
+        "C6",
+        "C4",
+        "C3",
+        "H4",
+        "S4",
+        "C5",
+        "D4",
+        "S3"
+      ],
+      "example": [
+        [
+          "S3",
+          "H3",
+          "C3"
+        ],
+        [
+          "S4",
+          "H4",
+          "D4"
+        ],
+        [
+          "C4",
+          "C5",
+          "C6"
+        ]
+      ],
+      "validTriples": 7,
+      "solutions": 1
+    },
+    {
+      "id": "J015",
+      "mode": "M",
+      "tier": 3,
+      "cards": [
+        "S6",
+        "S5",
+        "S7",
+        "H5",
+        "H6",
+        "D7",
+        "C6",
+        "H7",
+        "D5"
+      ],
+      "example": [
+        [
+          "S7",
+          "H7",
+          "D7"
+        ],
+        [
+          "S5",
+          "H5",
+          "D5"
+        ],
+        [
+          "S6",
+          "H6",
+          "C6"
+        ]
+      ],
+      "validTriples": 5,
+      "solutions": 1
+    },
+    {
+      "id": "J016",
+      "mode": "F",
+      "tier": 1,
+      "queue": [
+        "H8",
+        "S4",
+        "C6",
+        "D7",
+        "S1",
+        "D9",
+        "S5",
+        "C3",
+        "D2"
+      ],
+      "previewNext": 8,
+      "example": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "J017",
+      "mode": "F",
+      "tier": 1,
+      "queue": [
+        "C2",
+        "D5",
+        "S8",
+        "H9",
+        "S1",
+        "H4",
+        "H6",
+        "C9",
+        "C1"
+      ],
+      "previewNext": 8,
+      "example": [
+        2,
+        1,
+        3,
+        1,
+        1,
+        2,
+        3,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "J018",
+      "mode": "F",
+      "tier": 1,
+      "queue": [
+        "D5",
+        "D10",
+        "H2",
+        "S1",
+        "S3",
+        "D1",
+        "H4",
+        "C9",
+        "H10"
+      ],
+      "previewNext": 8,
+      "example": [
+        3,
+        2,
+        2,
+        3,
+        2,
+        1,
+        1,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "J019",
+      "mode": "F",
+      "tier": 1,
+      "queue": [
+        "S3",
+        "H4",
+        "S7",
+        "S6",
+        "D2",
+        "C1",
+        "D10",
+        "S5",
+        "C7"
+      ],
+      "previewNext": 8,
+      "example": [
+        3,
+        1,
+        3,
+        2,
+        2,
+        1,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "J020",
+      "mode": "F",
+      "tier": 1,
+      "queue": [
+        "D4",
+        "H3",
+        "D1",
+        "C5",
+        "S5",
+        "H4",
+        "S7",
+        "S10",
+        "C6"
+      ],
+      "previewNext": 8,
+      "example": [
+        2,
+        1,
+        2,
+        3,
+        1,
+        3,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "J021",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "D3",
+        "D10",
+        "S7",
+        "H6",
+        "D4",
+        "S4",
+        "D2",
+        "S6",
+        "S3"
+      ],
+      "previewNext": 4,
+      "example": [
+        2,
+        2,
+        3,
+        1,
+        3,
+        3,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "J022",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "C6",
+        "H1",
+        "S1",
+        "H8",
+        "S8",
+        "H6",
+        "H5",
+        "S6",
+        "H4"
+      ],
+      "previewNext": 4,
+      "example": [
+        2,
+        1,
+        2,
+        1,
+        2,
+        3,
+        3,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "J023",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "C8",
+        "C7",
+        "C2",
+        "C1",
+        "C6",
+        "S6",
+        "H10",
+        "C3",
+        "S2"
+      ],
+      "previewNext": 4,
+      "example": [
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "id": "J024",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "S8",
+        "C7",
+        "H6",
+        "C1",
+        "D1",
+        "S1",
+        "H7",
+        "D5",
+        "C9"
+      ],
+      "previewNext": 4,
+      "example": [
+        1,
+        3,
+        1,
+        2,
+        3,
+        1,
+        3,
+        2,
+        2
+      ]
+    },
+    {
+      "id": "J025",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "S9",
+        "D9",
+        "C3",
+        "C4",
+        "S2",
+        "S3",
+        "C5",
+        "H3",
+        "S7"
+      ],
+      "previewNext": 4,
+      "example": [
+        3,
+        1,
+        2,
+        1,
+        1,
+        3,
+        2,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "J026",
+      "mode": "F",
+      "tier": 3,
+      "queue": [
+        "D1",
+        "D5",
+        "C7",
+        "D3",
+        "D9",
+        "C9",
+        "S5",
+        "S1",
+        "H5"
+      ],
+      "previewNext": 2,
+      "example": [
+        2,
+        3,
+        1,
+        1,
+        2,
+        3,
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "id": "J027",
+      "mode": "F",
+      "tier": 3,
+      "queue": [
+        "C8",
+        "D6",
+        "S1",
+        "C7",
+        "D1",
+        "C5",
+        "C9",
+        "D4",
+        "H4"
+      ],
+      "previewNext": 2,
+      "example": [
+        3,
+        3,
+        3,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "J028",
+      "mode": "F",
+      "tier": 3,
+      "queue": [
+        "D1",
+        "S7",
+        "D5",
+        "S10",
+        "D8",
+        "S6",
+        "D3",
+        "S1",
+        "C4"
+      ],
+      "previewNext": 2,
+      "example": [
+        2,
+        3,
+        3,
+        2,
+        1,
+        1,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "J029",
+      "mode": "F",
+      "tier": 3,
+      "queue": [
+        "D5",
+        "S2",
+        "C3",
+        "C4",
+        "C5",
+        "S5",
+        "D7",
+        "C6",
+        "S8"
+      ],
+      "previewNext": 2,
+      "example": [
+        3,
+        3,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "J030",
+      "mode": "F",
+      "tier": 3,
+      "queue": [
+        "H7",
+        "C6",
+        "S6",
+        "D3",
+        "C1",
+        "H3",
+        "D5",
+        "C8",
+        "D6"
+      ],
+      "previewNext": 2,
+      "example": [
+        2,
+        3,
+        1,
+        3,
+        1,
+        2,
+        2,
+        1,
+        3
+      ]
+    },
+    {
+      "id": "J031",
+      "mode": "U",
+      "tier": 1,
+      "base": "H5",
+      "piles": [
+        [
+          "C4",
+          "S3"
+        ],
+        [
+          "H6",
+          "C5"
+        ],
+        [
+          "S2",
+          "H1"
+        ]
+      ],
+      "example": [
+        2,
+        2,
+        1,
+        1,
+        3,
+        3
+      ],
+      "solutions": 1
+    },
+    {
+      "id": "J032",
+      "mode": "U",
+      "tier": 1,
+      "base": "H9",
+      "piles": [
+        [
+          "C8",
+          "S8"
+        ],
+        [
+          "D7",
+          "D9"
+        ],
+        [
+          "H8",
+          "S9"
+        ]
+      ],
+      "example": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        3
+      ],
+      "solutions": 6
+    },
+    {
+      "id": "J033",
+      "mode": "U",
+      "tier": 1,
+      "base": "C2",
+      "piles": [
+        [
+          "H1",
+          "D2"
+        ],
+        [
+          "S1",
+          "H2"
+        ],
+        [
+          "C1",
+          "S2"
+        ]
+      ],
+      "example": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3
+      ],
+      "solutions": 6
+    },
+    {
+      "id": "J034",
+      "mode": "U",
+      "tier": 1,
+      "base": "C9",
+      "piles": [
+        [
+          "S9",
+          "D8"
+        ],
+        [
+          "D9",
+          "H9"
+        ],
+        [
+          "D10",
+          "S10"
+        ]
+      ],
+      "example": [
+        3,
+        1,
+        1,
+        2,
+        3,
+        2
+      ],
+      "solutions": 3
+    },
+    {
+      "id": "J035",
+      "mode": "U",
+      "tier": 1,
+      "base": "C6",
+      "piles": [
+        [
+          "D4",
+          "S4"
+        ],
+        [
+          "S5",
+          "D5"
+        ],
+        [
+          "H5",
+          "S6"
+        ]
+      ],
+      "example": [
+        2,
+        1,
+        2,
+        1,
+        3,
+        3
+      ],
+      "solutions": 6
+    },
+    {
+      "id": "J036",
+      "mode": "U",
+      "tier": 2,
+      "base": "D3",
+      "piles": [
+        [
+          "D4",
+          "C4",
+          "S6"
+        ],
+        [
+          "H4",
+          "S3",
+          "C5"
+        ],
+        [
+          "H3",
+          "S4",
+          "C3"
+        ]
+      ],
+      "example": [
+        1,
+        3,
+        2,
+        2,
+        3,
+        3,
+        1,
+        2,
+        1
+      ],
+      "solutions": 6
+    },
+    {
+      "id": "J037",
+      "mode": "U",
+      "tier": 2,
+      "base": "D2",
+      "piles": [
+        [
+          "S1",
+          "C2",
+          "D6"
+        ],
+        [
+          "D1",
+          "S2",
+          "D5"
+        ],
+        [
+          "C3",
+          "S4",
+          "D7"
+        ]
+      ],
+      "example": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        2,
+        1,
+        3
+      ],
+      "solutions": 2
+    },
+    {
+      "id": "J038",
+      "mode": "U",
+      "tier": 2,
+      "base": "H4",
+      "piles": [
+        [
+          "D6",
+          "H5",
+          "C5"
+        ],
+        [
+          "S5",
+          "S6",
+          "S4"
+        ],
+        [
+          "D5",
+          "D4",
+          "D3"
+        ]
+      ],
+      "example": [
+        2,
+        1,
+        1,
+        2,
+        1,
+        2,
+        3,
+        3,
+        3
+      ],
+      "solutions": 17
+    },
+    {
+      "id": "J039",
+      "mode": "U",
+      "tier": 2,
+      "base": "C3",
+      "piles": [
+        [
+          "D3",
+          "D4",
+          "C7"
+        ],
+        [
+          "H4",
+          "S5",
+          "S6"
+        ],
+        [
+          "C4",
+          "C5",
+          "C8"
+        ]
+      ],
+      "example": [
+        2,
+        1,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        3
+      ],
+      "solutions": 8
+    },
+    {
+      "id": "J040",
+      "mode": "U",
+      "tier": 2,
+      "base": "S8",
+      "piles": [
+        [
+          "S9",
+          "C7",
+          "C6"
+        ],
+        [
+          "C8",
+          "H6",
+          "D7"
+        ],
+        [
+          "S7",
+          "H8",
+          "D5"
+        ]
+      ],
+      "example": [
+        1,
+        2,
+        1,
+        2,
+        3,
+        3,
+        2,
+        1,
+        3
+      ],
+      "solutions": 12
+    },
+    {
+      "id": "J041",
+      "mode": "U",
+      "tier": 3,
+      "base": "H6",
+      "piles": [
+        [
+          "C9",
+          "D6",
+          "S5",
+          "S2"
+        ],
+        [
+          "C7",
+          "D8",
+          "H8",
+          "C6"
+        ],
+        [
+          "S7",
+          "D7",
+          "D4",
+          "D3"
+        ]
+      ],
+      "example": [
+        2,
+        2,
+        1,
+        2,
+        3,
+        1,
+        3,
+        2,
+        1,
+        3,
+        3,
+        1
+      ],
+      "solutions": 2
+    },
+    {
+      "id": "J042",
+      "mode": "U",
+      "tier": 3,
+      "base": "S2",
+      "piles": [
+        [
+          "D2",
+          "H4",
+          "D6",
+          "C4"
+        ],
+        [
+          "H1",
+          "C1",
+          "C2",
+          "S5"
+        ],
+        [
+          "S3",
+          "D5",
+          "D7",
+          "H6"
+        ]
+      ],
+      "example": [
+        2,
+        1,
+        2,
+        2,
+        3,
+        1,
+        3,
+        1,
+        3,
+        3,
+        2,
+        1
+      ],
+      "solutions": 1
+    },
+    {
+      "id": "J043",
+      "mode": "U",
+      "tier": 3,
+      "base": "D3",
+      "piles": [
+        [
+          "C2",
+          "S4",
+          "H4",
+          "D5"
+        ],
+        [
+          "H2",
+          "H1",
+          "C3",
+          "S3"
+        ],
+        [
+          "H3",
+          "S1",
+          "D2",
+          "S2"
+        ]
+      ],
+      "example": [
+        1,
+        3,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      "solutions": 2
+    },
+    {
+      "id": "J044",
+      "mode": "U",
+      "tier": 3,
+      "base": "H7",
+      "piles": [
+        [
+          "C8",
+          "H5",
+          "D4",
+          "S3"
+        ],
+        [
+          "H8",
+          "C6",
+          "D2",
+          "H2"
+        ],
+        [
+          "S7",
+          "C7",
+          "C1",
+          "C3"
+        ]
+      ],
+      "example": [
+        1,
+        3,
+        2,
+        3,
+        2,
+        1,
+        1,
+        1,
+        2,
+        3,
+        2,
+        3
+      ],
+      "solutions": 2
+    },
+    {
+      "id": "J045",
+      "mode": "U",
+      "tier": 3,
+      "base": "S3",
+      "piles": [
+        [
+          "D2",
+          "C6",
+          "C7",
+          "C3"
+        ],
+        [
+          "D4",
+          "S4",
+          "C4",
+          "H5"
+        ],
+        [
+          "D3",
+          "D5",
+          "H6",
+          "C5"
+        ]
+      ],
+      "example": [
+        1,
+        3,
+        2,
+        3,
+        1,
+        1,
+        3,
+        3,
+        2,
+        1,
+        2,
+        2
+      ],
+      "solutions": 1
+    },
+    {
+      "id": "J046",
+      "mode": "L",
+      "tier": 1,
+      "rounds": [
+        {
+          "targets": [
+            "H3",
+            "S6",
+            "D9"
+          ],
+          "cards": [
+            "S2",
+            "C4",
+            "C7"
+          ],
+          "example": [
+            "C4",
+            "C7",
+            "S2"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "D4",
+            "D1",
+            "C9"
+          ],
+          "cards": [
+            "H3",
+            "H6",
+            "C7"
+          ],
+          "example": [
+            "H6",
+            "H3",
+            "C7"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "C3",
+            "S10",
+            "D1"
+          ],
+          "cards": [
+            "C4",
+            "H10",
+            "S3"
+          ],
+          "example": [
+            "H10",
+            "S3",
+            "C4"
+          ],
+          "winningOrders": 4
+        }
+      ]
+    },
+    {
+      "id": "J047",
+      "mode": "L",
+      "tier": 1,
+      "rounds": [
+        {
+          "targets": [
+            "H5",
+            "S4",
+            "S9"
+          ],
+          "cards": [
+            "S7",
+            "C2",
+            "C8"
+          ],
+          "example": [
+            "S7",
+            "C8",
+            "C2"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "S9",
+            "H2",
+            "S6"
+          ],
+          "cards": [
+            "D2",
+            "S7",
+            "S10"
+          ],
+          "example": [
+            "S10",
+            "S7",
+            "D2"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "H4",
+            "H8",
+            "H5"
+          ],
+          "cards": [
+            "S10",
+            "C2",
+            "D5"
+          ],
+          "example": [
+            "D5",
+            "S10",
+            "C2"
+          ],
+          "winningOrders": 2
+        }
+      ]
+    },
+    {
+      "id": "J048",
+      "mode": "L",
+      "tier": 1,
+      "rounds": [
+        {
+          "targets": [
+            "S9",
+            "S4",
+            "C7"
+          ],
+          "cards": [
+            "S2",
+            "C10",
+            "H7"
+          ],
+          "example": [
+            "S2",
+            "H7",
+            "C10"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "C9",
+            "D1",
+            "D5"
+          ],
+          "cards": [
+            "H4",
+            "S6",
+            "C5"
+          ],
+          "example": [
+            "H4",
+            "C5",
+            "S6"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "S4",
+            "C7",
+            "D1"
+          ],
+          "cards": [
+            "S6",
+            "S5",
+            "S3"
+          ],
+          "example": [
+            "S6",
+            "S5",
+            "S3"
+          ],
+          "winningOrders": 4
+        }
+      ]
+    },
+    {
+      "id": "J049",
+      "mode": "L",
+      "tier": 1,
+      "rounds": [
+        {
+          "targets": [
+            "C3",
+            "D10",
+            "D4"
+          ],
+          "cards": [
+            "C10",
+            "D6",
+            "H1"
+          ],
+          "example": [
+            "D6",
+            "H1",
+            "C10"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "S7",
+            "C6",
+            "H2"
+          ],
+          "cards": [
+            "H1",
+            "H5",
+            "S9"
+          ],
+          "example": [
+            "S9",
+            "H1",
+            "H5"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "C3",
+            "D5",
+            "D7"
+          ],
+          "cards": [
+            "H6",
+            "C10",
+            "S2"
+          ],
+          "example": [
+            "S2",
+            "H6",
+            "C10"
+          ],
+          "winningOrders": 4
+        }
+      ]
+    },
+    {
+      "id": "J050",
+      "mode": "L",
+      "tier": 1,
+      "rounds": [
+        {
+          "targets": [
+            "D9",
+            "D3",
+            "C2"
+          ],
+          "cards": [
+            "S3",
+            "S7",
+            "C1"
+          ],
+          "example": [
+            "C1",
+            "S7",
+            "S3"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "H3",
+            "C6",
+            "S7"
+          ],
+          "cards": [
+            "D10",
+            "S1",
+            "C5"
+          ],
+          "example": [
+            "C5",
+            "S1",
+            "D10"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "C4",
+            "C5",
+            "H9"
+          ],
+          "cards": [
+            "C9",
+            "D7",
+            "D3"
+          ],
+          "example": [
+            "D7",
+            "C9",
+            "D3"
+          ],
+          "winningOrders": 2
+        }
+      ]
+    },
+    {
+      "id": "J051",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "S5",
+            "D6",
+            "H10"
+          ],
+          "cards": [
+            "D3",
+            "D8",
+            "S7"
+          ],
+          "example": [
+            "S7",
+            "D8",
+            "D3"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "H6",
+            "S5",
+            "C1"
+          ],
+          "cards": [
+            "D5",
+            "H2",
+            "D7"
+          ],
+          "example": [
+            "H2",
+            "D7",
+            "D5"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "D3",
+            "S1",
+            "D10"
+          ],
+          "cards": [
+            "C10",
+            "C6",
+            "C3"
+          ],
+          "example": [
+            "C6",
+            "C3",
+            "C10"
+          ],
+          "winningOrders": 4
+        }
+      ]
+    },
+    {
+      "id": "J052",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "D4",
+            "S8",
+            "D7"
+          ],
+          "cards": [
+            "S10",
+            "C5",
+            "H6"
+          ],
+          "example": [
+            "H6",
+            "S10",
+            "C5"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "D7",
+            "C3",
+            "D9"
+          ],
+          "cards": [
+            "S6",
+            "S8",
+            "D4"
+          ],
+          "example": [
+            "S8",
+            "S6",
+            "D4"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "H10",
+            "H4",
+            "C6"
+          ],
+          "cards": [
+            "S5",
+            "S7",
+            "D1"
+          ],
+          "example": [
+            "D1",
+            "S5",
+            "S7"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "J053",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "H2",
+            "S6",
+            "S4"
+          ],
+          "cards": [
+            "C6",
+            "H1",
+            "H9"
+          ],
+          "example": [
+            "H9",
+            "H1",
+            "C6"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "H8",
+            "D6",
+            "H10"
+          ],
+          "cards": [
+            "C3",
+            "H7",
+            "C10"
+          ],
+          "example": [
+            "C10",
+            "H7",
+            "C3"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "S6",
+            "C3",
+            "H10"
+          ],
+          "cards": [
+            "D3",
+            "S9",
+            "D7"
+          ],
+          "example": [
+            "S9",
+            "D7",
+            "D3"
+          ],
+          "winningOrders": 2
+        }
+      ]
+    },
+    {
+      "id": "J054",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "H6",
+            "D1",
+            "H7"
+          ],
+          "cards": [
+            "C10",
+            "C6",
+            "C2"
+          ],
+          "example": [
+            "C6",
+            "C2",
+            "C10"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "C10",
+            "C3",
+            "S2"
+          ],
+          "cards": [
+            "D10",
+            "D9",
+            "S3"
+          ],
+          "example": [
+            "S3",
+            "D9",
+            "D10"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "D2",
+            "D8",
+            "D9"
+          ],
+          "cards": [
+            "D7",
+            "C9",
+            "C1"
+          ],
+          "example": [
+            "D7",
+            "C9",
+            "C1"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "J055",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "C3",
+            "S10",
+            "D8"
+          ],
+          "cards": [
+            "H5",
+            "C2",
+            "D9"
+          ],
+          "example": [
+            "H5",
+            "C2",
+            "D9"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "C7",
+            "C5",
+            "S8"
+          ],
+          "cards": [
+            "D3",
+            "D8",
+            "S9"
+          ],
+          "example": [
+            "S9",
+            "D8",
+            "D3"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "H10",
+            "D9",
+            "H2"
+          ],
+          "cards": [
+            "C1",
+            "H3",
+            "S10"
+          ],
+          "example": [
+            "C1",
+            "S10",
+            "H3"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "J056",
+      "mode": "L",
+      "tier": 3,
+      "rounds": [
+        {
+          "targets": [
+            "H8",
+            "S7",
+            "H9"
+          ],
+          "cards": [
+            "S8",
+            "C1",
+            "D9"
+          ],
+          "example": [
+            "D9",
+            "S8",
+            "C1"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "D6",
+            "D1",
+            "D10"
+          ],
+          "cards": [
+            "H7",
+            "S1",
+            "H6"
+          ],
+          "example": [
+            "H7",
+            "H6",
+            "S1"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "S7",
+            "S10",
+            "D5"
+          ],
+          "cards": [
+            "D6",
+            "H3",
+            "S9"
+          ],
+          "example": [
+            "S9",
+            "H3",
+            "D6"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "J057",
+      "mode": "L",
+      "tier": 3,
+      "rounds": [
+        {
+          "targets": [
+            "H10",
+            "C7",
+            "S4"
+          ],
+          "cards": [
+            "H1",
+            "S9",
+            "H6"
+          ],
+          "example": [
+            "H1",
+            "S9",
+            "H6"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "S10",
+            "D8",
+            "S2"
+          ],
+          "cards": [
+            "H9",
+            "D4",
+            "D1"
+          ],
+          "example": [
+            "D1",
+            "H9",
+            "D4"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "D7",
+            "H2",
+            "C9"
+          ],
+          "cards": [
+            "S8",
+            "C4",
+            "S2"
+          ],
+          "example": [
+            "S8",
+            "C4",
+            "S2"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "J058",
+      "mode": "L",
+      "tier": 3,
+      "rounds": [
+        {
+          "targets": [
+            "S5",
+            "H10",
+            "C2"
+          ],
+          "cards": [
+            "D5",
+            "H7",
+            "S2"
+          ],
+          "example": [
+            "H7",
+            "S2",
+            "D5"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "C7",
+            "C4",
+            "C3"
+          ],
+          "cards": [
+            "C2",
+            "S4",
+            "S6"
+          ],
+          "example": [
+            "C2",
+            "S6",
+            "S4"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "H8",
+            "C5",
+            "H7"
+          ],
+          "cards": [
+            "C3",
+            "D7",
+            "D8"
+          ],
+          "example": [
+            "C3",
+            "D7",
+            "D8"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "J059",
+      "mode": "L",
+      "tier": 3,
+      "rounds": [
+        {
+          "targets": [
+            "S6",
+            "D10",
+            "H2"
+          ],
+          "cards": [
+            "S7",
+            "S3",
+            "S1"
+          ],
+          "example": [
+            "S7",
+            "S1",
+            "S3"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "D5",
+            "S7",
+            "S10"
+          ],
+          "cards": [
+            "D3",
+            "C9",
+            "D7"
+          ],
+          "example": [
+            "D7",
+            "C9",
+            "D3"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "C2",
+            "C1",
+            "D6"
+          ],
+          "cards": [
+            "D1",
+            "C3",
+            "H2"
+          ],
+          "example": [
+            "C3",
+            "H2",
+            "D1"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "J060",
+      "mode": "L",
+      "tier": 3,
+      "rounds": [
+        {
+          "targets": [
+            "H10",
+            "D3",
+            "C9"
+          ],
+          "cards": [
+            "S10",
+            "S3",
+            "S6"
+          ],
+          "example": [
+            "S3",
+            "S6",
+            "S10"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "H9",
+            "H1",
+            "C8"
+          ],
+          "cards": [
+            "C5",
+            "S9",
+            "D1"
+          ],
+          "example": [
+            "D1",
+            "C5",
+            "S9"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "S4",
+            "H8",
+            "H10"
+          ],
+          "cards": [
+            "C7",
+            "C10",
+            "D3"
+          ],
+          "example": [
+            "C7",
+            "C10",
+            "D3"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "J061",
+      "mode": "H",
+      "tier": 1,
+      "cards": [
+        "H3",
+        "D4",
+        "S3",
+        "C4",
+        "H8",
+        "D9",
+        "S8",
+        "C9"
+      ],
+      "target": "D4",
+      "questions": [
+        "atLeast8",
+        "hearts",
+        "even",
+        "atLeast6",
+        "red"
+      ],
+      "example": [
+        "red",
+        "atLeast6",
+        "even"
+      ],
+      "answers": [
+        true,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "J062",
+      "mode": "W",
+      "tier": 1,
+      "top": [
+        "H4",
+        "H5",
+        "S10"
+      ],
+      "bottom": [
+        "S2",
+        "D3",
+        "H6"
+      ],
+      "example": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "J063",
+      "mode": "H",
+      "tier": 1,
+      "cards": [
+        "S6",
+        "S8",
+        "S9",
+        "C9"
+      ],
+      "target": "S8",
+      "questions": [
+        "spades",
+        "middle",
+        "even",
+        "atLeast8",
+        "clubs"
+      ],
+      "example": [
+        "middle",
+        "spades",
+        "even"
+      ],
+      "answers": [
+        false,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "J064",
+      "mode": "W",
+      "tier": 1,
+      "top": [
+        "S5",
+        "C1",
+        "D1"
+      ],
+      "bottom": [
+        "S3",
+        "D7",
+        "S1"
+      ],
+      "example": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "J065",
+      "mode": "H",
+      "tier": 1,
+      "cards": [
+        "D2",
+        "S3",
+        "H6",
+        "S9"
+      ],
+      "target": "S3",
+      "questions": [
+        "spades",
+        "atLeast8",
+        "red",
+        "atLeast6",
+        "middle"
+      ],
+      "example": [
+        "spades",
+        "atLeast6",
+        "red"
+      ],
+      "answers": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "J066",
+      "mode": "W",
+      "tier": 2,
+      "top": [
+        "C6",
+        "H6",
+        "H2"
+      ],
+      "bottom": [
+        "C9",
+        "S6",
+        "C4"
+      ],
+      "example": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "J067",
+      "mode": "H",
+      "tier": 2,
+      "cards": [
+        "C5",
+        "H2",
+        "C6",
+        "H4",
+        "C2",
+        "H7"
+      ],
+      "target": "H2",
+      "questions": [
+        "atLeast4",
+        "atLeast6",
+        "clubs",
+        "red",
+        "even"
+      ],
+      "example": [
+        "red",
+        "atLeast4",
+        "atLeast6"
+      ],
+      "answers": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "J068",
+      "mode": "W",
+      "tier": 2,
+      "top": [
+        "D3",
+        "H5",
+        "H4"
+      ],
+      "bottom": [
+        "H6",
+        "C2",
+        "D10"
+      ],
+      "example": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "J069",
+      "mode": "H",
+      "tier": 2,
+      "cards": [
+        "C8",
+        "D9",
+        "H5",
+        "H9",
+        "S7",
+        "D5"
+      ],
+      "target": "H5",
+      "questions": [
+        "diamonds",
+        "middle",
+        "red",
+        "clubs",
+        "hearts"
+      ],
+      "example": [
+        "red",
+        "middle",
+        "hearts"
+      ],
+      "answers": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "J070",
+      "mode": "W",
+      "tier": 2,
+      "top": [
+        "H4",
+        "C5",
+        "D5"
+      ],
+      "bottom": [
+        "H5",
+        "H1",
+        "D10"
+      ],
+      "example": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "J071",
+      "mode": "H",
+      "tier": 3,
+      "cards": [
+        "H1",
+        "D6",
+        "H9",
+        "S7",
+        "C2",
+        "D2",
+        "S10",
+        "C3"
+      ],
+      "target": "D6",
+      "questions": [
+        "even",
+        "clubs",
+        "red",
+        "atLeast6",
+        "atLeast4"
+      ],
+      "example": [
+        "even",
+        "atLeast6",
+        "red"
+      ],
+      "answers": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "J072",
+      "mode": "W",
+      "tier": 3,
+      "top": [
+        "H1",
+        "C1",
+        "D4"
+      ],
+      "bottom": [
+        "C7",
+        "H4",
+        "S1"
+      ],
+      "example": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "J073",
+      "mode": "H",
+      "tier": 3,
+      "cards": [
+        "H3",
+        "C3",
+        "H9",
+        "H2",
+        "D9",
+        "C10",
+        "C2",
+        "H6"
+      ],
+      "target": "H3",
+      "questions": [
+        "atLeast8",
+        "atLeast6",
+        "even",
+        "hearts",
+        "atLeast4"
+      ],
+      "example": [
+        "atLeast4",
+        "even",
+        "hearts"
+      ],
+      "answers": [
+        false,
+        false,
+        true
+      ]
+    },
+    {
+      "id": "J074",
+      "mode": "W",
+      "tier": 3,
+      "top": [
+        "H7",
+        "C8",
+        "D7"
+      ],
+      "bottom": [
+        "C7",
+        "C3",
+        "S4"
+      ],
+      "example": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "J075",
+      "mode": "W",
+      "tier": 3,
+      "top": [
+        "D4",
+        "C4",
+        "D6"
+      ],
+      "bottom": [
+        "S8",
+        "S4",
+        "H1"
+      ],
+      "example": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "J076",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "D3",
+        "H6",
+        "H5",
+        "C9",
+        "S10",
+        "D6",
+        "C6",
+        "S2",
+        "H4"
+      ],
+      "targets": [
+        "S5",
+        "D5",
+        "H8"
+      ],
+      "example": [
+        [
+          "H4",
+          "H5",
+          "H6"
+        ],
+        [
+          "S2",
+          "D3",
+          "S10"
+        ],
+        [
+          "C6",
+          "D6",
+          "C9"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 4,
+      "solutions": 1
+    },
+    {
+      "id": "J077",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "D9",
+        "D10",
+        "C10",
+        "H10",
+        "S2",
+        "H3",
+        "H9",
+        "S4",
+        "C3"
+      ],
+      "targets": [
+        "C1",
+        "H1",
+        "S1"
+      ],
+      "example": [
+        [
+          "H10",
+          "C10",
+          "D10"
+        ],
+        [
+          "S2",
+          "S4",
+          "D9"
+        ],
+        [
+          "H3",
+          "H9",
+          "C3"
+        ]
+      ],
+      "validTriples": 1,
+      "partialGroups": 4,
+      "solutions": 4
+    },
+    {
+      "id": "J078",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "S6",
+        "D3",
+        "S9",
+        "H6",
+        "D5",
+        "C2",
+        "D4",
+        "C3",
+        "D6"
+      ],
+      "targets": [
+        "H1",
+        "S3",
+        "H2"
+      ],
+      "example": [
+        [
+          "D4",
+          "D5",
+          "D6"
+        ],
+        [
+          "S6",
+          "H6",
+          "C3"
+        ],
+        [
+          "C2",
+          "S9",
+          "D3"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 8,
+      "solutions": 8
+    },
+    {
+      "id": "J079",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "S1",
+        "D8",
+        "D4",
+        "H6",
+        "H10",
+        "D5",
+        "D6",
+        "C4",
+        "S4"
+      ],
+      "targets": [
+        "D2",
+        "S2",
+        "C5"
+      ],
+      "example": [
+        [
+          "D4",
+          "D5",
+          "D6"
+        ],
+        [
+          "S1",
+          "S4",
+          "H10"
+        ],
+        [
+          "D8",
+          "C4",
+          "H6"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 5,
+      "solutions": 5
+    },
+    {
+      "id": "J080",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "H5",
+        "S4",
+        "D6",
+        "S9",
+        "H4",
+        "S5",
+        "D9",
+        "C10",
+        "C9"
+      ],
+      "targets": [
+        "C2",
+        "H3",
+        "S6"
+      ],
+      "example": [
+        [
+          "S9",
+          "C9",
+          "D9"
+        ],
+        [
+          "H4",
+          "H5",
+          "D6"
+        ],
+        [
+          "S5",
+          "S4",
+          "C10"
+        ]
+      ],
+      "validTriples": 1,
+      "partialGroups": 4,
+      "solutions": 4
+    },
+    {
+      "id": "J081",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "H4",
+        "S1",
+        "D4",
+        "H5",
+        "C2",
+        "D2",
+        "S4",
+        "S9",
+        "H3"
+      ],
+      "targets": [
+        "H1",
+        "D1",
+        "C1"
+      ],
+      "example": [
+        [
+          "S4",
+          "H4",
+          "D4"
+        ],
+        [
+          "S1",
+          "S9",
+          "H5"
+        ],
+        [
+          "H3",
+          "D2",
+          "C2"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 5,
+      "solutions": 1
+    },
+    {
+      "id": "J082",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "D3",
+        "C5",
+        "S5",
+        "S1",
+        "C9",
+        "D5",
+        "D2",
+        "C4",
+        "C3"
+      ],
+      "targets": [
+        "H1",
+        "C1",
+        "H2"
+      ],
+      "example": [
+        [
+          "C3",
+          "C4",
+          "C5"
+        ],
+        [
+          "S1",
+          "C9",
+          "D5"
+        ],
+        [
+          "D2",
+          "D3",
+          "S5"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 4,
+      "solutions": 2
+    },
+    {
+      "id": "J083",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "H9",
+        "S5",
+        "C1",
+        "S4",
+        "C10",
+        "S3",
+        "C4",
+        "S2",
+        "D4"
+      ],
+      "targets": [
+        "D7",
+        "S1",
+        "D1"
+      ],
+      "example": [
+        [
+          "S3",
+          "S4",
+          "S5"
+        ],
+        [
+          "C1",
+          "C10",
+          "D4"
+        ],
+        [
+          "H9",
+          "C4",
+          "S2"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 9,
+      "solutions": 6
+    },
+    {
+      "id": "J084",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "C8",
+        "D5",
+        "H3",
+        "H5",
+        "H1",
+        "C6",
+        "H4",
+        "C5",
+        "D6"
+      ],
+      "targets": [
+        "S1",
+        "C2",
+        "D1"
+      ],
+      "example": [
+        [
+          "H5",
+          "C5",
+          "D5"
+        ],
+        [
+          "H1",
+          "C8",
+          "D6"
+        ],
+        [
+          "C6",
+          "H3",
+          "H4"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 6,
+      "solutions": 4
+    },
+    {
+      "id": "J085",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "D6",
+        "H5",
+        "D5",
+        "C3",
+        "D7",
+        "S7",
+        "H1",
+        "D4",
+        "S9"
+      ],
+      "targets": [
+        "S5",
+        "S1",
+        "S3"
+      ],
+      "example": [
+        [
+          "D4",
+          "D5",
+          "D6"
+        ],
+        [
+          "S9",
+          "H1",
+          "H5"
+        ],
+        [
+          "S7",
+          "C3",
+          "D7"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 6,
+      "solutions": 3
+    },
+    {
+      "id": "J086",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "C5",
+        "C6",
+        "C8",
+        "C3",
+        "D10",
+        "C1",
+        "C9",
+        "S2",
+        "C7"
+      ],
+      "targets": [
+        "D1",
+        "D2",
+        "S7"
+      ],
+      "example": [
+        [
+          "C6",
+          "C7",
+          "C8"
+        ],
+        [
+          "C1",
+          "C5",
+          "C9"
+        ],
+        [
+          "S2",
+          "C3",
+          "D10"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 4,
+      "solutions": 1
+    },
+    {
+      "id": "J087",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "H5",
+        "C9",
+        "D6",
+        "C2",
+        "C4",
+        "D2",
+        "D1",
+        "D3",
+        "S2"
+      ],
+      "targets": [
+        "S1",
+        "C1",
+        "H6"
+      ],
+      "example": [
+        [
+          "D1",
+          "D2",
+          "D3"
+        ],
+        [
+          "H5",
+          "C4",
+          "D6"
+        ],
+        [
+          "C2",
+          "S2",
+          "C9"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 5,
+      "solutions": 1
+    },
+    {
+      "id": "J088",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "C5",
+        "H3",
+        "S10",
+        "D7",
+        "C8",
+        "S3",
+        "C4",
+        "H2",
+        "C3"
+      ],
+      "targets": [
+        "H5",
+        "H8",
+        "S1"
+      ],
+      "example": [
+        [
+          "S3",
+          "H3",
+          "C3"
+        ],
+        [
+          "H2",
+          "C5",
+          "C8"
+        ],
+        [
+          "D7",
+          "S10",
+          "C4"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 3,
+      "solutions": 1
+    },
+    {
+      "id": "J089",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "H2",
+        "H10",
+        "H9",
+        "S10",
+        "D4",
+        "C3",
+        "C2",
+        "C4",
+        "C10"
+      ],
+      "targets": [
+        "C6",
+        "C9",
+        "D8"
+      ],
+      "example": [
+        [
+          "C2",
+          "C3",
+          "C4"
+        ],
+        [
+          "H2",
+          "H9",
+          "D4"
+        ],
+        [
+          "S10",
+          "C10",
+          "H10"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 5,
+      "solutions": 1
+    },
+    {
+      "id": "J090",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "C7",
+        "D1",
+        "H6",
+        "D6",
+        "C8",
+        "D7",
+        "C4",
+        "D3",
+        "C6"
+      ],
+      "targets": [
+        "C1",
+        "H4",
+        "C3"
+      ],
+      "example": [
+        [
+          "H6",
+          "C6",
+          "D6"
+        ],
+        [
+          "C7",
+          "D1",
+          "D7"
+        ],
+        [
+          "D3",
+          "C8",
+          "C4"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 3,
+      "solutions": 1
+    }
+  ],
+  "quickPlay": [
+    {
+      "id": "QM01",
+      "mode": "M",
+      "tier": 1,
+      "cards": [
+        "C7",
+        "H4",
+        "H3",
+        "D3",
+        "C3",
+        "H7",
+        "C4",
+        "S4",
+        "S7"
+      ],
+      "example": [
+        [
+          "S4",
+          "H4",
+          "C4"
+        ],
+        [
+          "S7",
+          "H7",
+          "C7"
+        ],
+        [
+          "H3",
+          "C3",
+          "D3"
+        ]
+      ],
+      "validTriples": 3,
+      "solutions": 1
+    },
+    {
+      "id": "QM02",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "C3",
+        "D2",
+        "S9",
+        "C9",
+        "D9",
+        "S2",
+        "C2",
+        "H2",
+        "C1"
+      ],
+      "example": [
+        [
+          "S9",
+          "C9",
+          "D9"
+        ],
+        [
+          "S2",
+          "H2",
+          "D2"
+        ],
+        [
+          "C1",
+          "C2",
+          "C3"
+        ]
+      ],
+      "validTriples": 6,
+      "solutions": 1
+    },
+    {
+      "id": "QM03",
+      "mode": "M",
+      "tier": 3,
+      "cards": [
+        "H4",
+        "H6",
+        "C3",
+        "H3",
+        "H7",
+        "H8",
+        "H5",
+        "H9",
+        "S3"
+      ],
+      "example": [
+        [
+          "S3",
+          "H3",
+          "C3"
+        ],
+        [
+          "H4",
+          "H5",
+          "H6"
+        ],
+        [
+          "H7",
+          "H8",
+          "H9"
+        ]
+      ],
+      "validTriples": 6,
+      "solutions": 1
+    },
+    {
+      "id": "QM04",
+      "mode": "M",
+      "tier": 1,
+      "cards": [
+        "D1",
+        "H10",
+        "C8",
+        "C6",
+        "H9",
+        "H1",
+        "H8",
+        "C7",
+        "C1"
+      ],
+      "example": [
+        [
+          "H1",
+          "C1",
+          "D1"
+        ],
+        [
+          "C6",
+          "C7",
+          "C8"
+        ],
+        [
+          "H8",
+          "H9",
+          "H10"
+        ]
+      ],
+      "validTriples": 3,
+      "solutions": 1
+    },
+    {
+      "id": "QM05",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "H6",
+        "D6",
+        "C3",
+        "D7",
+        "C6",
+        "D8",
+        "S3",
+        "H3",
+        "D9"
+      ],
+      "example": [
+        [
+          "S3",
+          "H3",
+          "C3"
+        ],
+        [
+          "H6",
+          "C6",
+          "D6"
+        ],
+        [
+          "D7",
+          "D8",
+          "D9"
+        ]
+      ],
+      "validTriples": 4,
+      "solutions": 1
+    },
+    {
+      "id": "QM06",
+      "mode": "M",
+      "tier": 3,
+      "cards": [
+        "S4",
+        "S2",
+        "C2",
+        "C5",
+        "D2",
+        "D4",
+        "H4",
+        "C4",
+        "C6"
+      ],
+      "example": [
+        [
+          "C4",
+          "C5",
+          "C6"
+        ],
+        [
+          "S4",
+          "H4",
+          "D4"
+        ],
+        [
+          "S2",
+          "C2",
+          "D2"
+        ]
+      ],
+      "validTriples": 6,
+      "solutions": 1
+    },
+    {
+      "id": "QM07",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "H9",
+        "S9",
+        "D10",
+        "H8",
+        "H10",
+        "S8",
+        "H7",
+        "C10",
+        "S10"
+      ],
+      "example": [
+        [
+          "H10",
+          "C10",
+          "D10"
+        ],
+        [
+          "S8",
+          "S9",
+          "S10"
+        ],
+        [
+          "H7",
+          "H8",
+          "H9"
+        ]
+      ],
+      "validTriples": 7,
+      "solutions": 1
+    },
+    {
+      "id": "QM08",
+      "mode": "M",
+      "tier": 3,
+      "cards": [
+        "H9",
+        "C7",
+        "H8",
+        "H7",
+        "D2",
+        "S2",
+        "H2",
+        "H10",
+        "S7"
+      ],
+      "example": [
+        [
+          "S2",
+          "H2",
+          "D2"
+        ],
+        [
+          "H8",
+          "H9",
+          "H10"
+        ],
+        [
+          "S7",
+          "H7",
+          "C7"
+        ]
+      ],
+      "validTriples": 4,
+      "solutions": 1
+    },
+    {
+      "id": "QM09",
+      "mode": "M",
+      "tier": 1,
+      "cards": [
+        "C8",
+        "C9",
+        "H8",
+        "D9",
+        "H9",
+        "H6",
+        "H5",
+        "H4",
+        "D8"
+      ],
+      "example": [
+        [
+          "H4",
+          "H5",
+          "H6"
+        ],
+        [
+          "H8",
+          "C8",
+          "D8"
+        ],
+        [
+          "H9",
+          "C9",
+          "D9"
+        ]
+      ],
+      "validTriples": 3,
+      "solutions": 1
+    },
+    {
+      "id": "QM10",
+      "mode": "M",
+      "tier": 2,
+      "cards": [
+        "D3",
+        "S2",
+        "D6",
+        "S1",
+        "D4",
+        "D5",
+        "D7",
+        "S3",
+        "D8"
+      ],
+      "example": [
+        [
+          "D6",
+          "D7",
+          "D8"
+        ],
+        [
+          "D3",
+          "D4",
+          "D5"
+        ],
+        [
+          "S1",
+          "S2",
+          "S3"
+        ]
+      ],
+      "validTriples": 5,
+      "solutions": 1
+    },
+    {
+      "id": "QF01",
+      "mode": "F",
+      "tier": 1,
+      "queue": [
+        "D3",
+        "H5",
+        "S9",
+        "D5",
+        "D7",
+        "C7",
+        "S5",
+        "C3",
+        "D1"
+      ],
+      "previewNext": 8,
+      "example": [
+        1,
+        1,
+        3,
+        3,
+        2,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "QF02",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "H2",
+        "H8",
+        "D8",
+        "D7",
+        "C5",
+        "H3",
+        "D5",
+        "C4",
+        "S3"
+      ],
+      "previewNext": 4,
+      "example": [
+        3,
+        3,
+        1,
+        2,
+        2,
+        1,
+        3,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "QF03",
+      "mode": "F",
+      "tier": 3,
+      "queue": [
+        "D4",
+        "D7",
+        "S4",
+        "S2",
+        "H10",
+        "D3",
+        "D10",
+        "H1",
+        "H4"
+      ],
+      "previewNext": 2,
+      "example": [
+        2,
+        2,
+        1,
+        3,
+        3,
+        3,
+        1,
+        1,
+        2
+      ]
+    },
+    {
+      "id": "QF04",
+      "mode": "F",
+      "tier": 1,
+      "queue": [
+        "C8",
+        "S2",
+        "D7",
+        "S5",
+        "H9",
+        "C1",
+        "D5",
+        "C5",
+        "H3"
+      ],
+      "previewNext": 8,
+      "example": [
+        1,
+        1,
+        2,
+        2,
+        3,
+        3,
+        1,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "QF05",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "C1",
+        "D5",
+        "H9",
+        "S5",
+        "S8",
+        "H5",
+        "C9",
+        "S1",
+        "D2"
+      ],
+      "previewNext": 4,
+      "example": [
+        1,
+        3,
+        1,
+        2,
+        2,
+        1,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "QF06",
+      "mode": "F",
+      "tier": 3,
+      "queue": [
+        "C4",
+        "H6",
+        "H7",
+        "S7",
+        "D2",
+        "C7",
+        "H4",
+        "S5",
+        "D3"
+      ],
+      "previewNext": 2,
+      "example": [
+        3,
+        2,
+        1,
+        3,
+        2,
+        2,
+        3,
+        1,
+        1
+      ]
+    },
+    {
+      "id": "QF07",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "D10",
+        "C4",
+        "S1",
+        "S7",
+        "C6",
+        "C5",
+        "D6",
+        "C2",
+        "H4"
+      ],
+      "previewNext": 4,
+      "example": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        2,
+        1
+      ]
+    },
+    {
+      "id": "QF08",
+      "mode": "F",
+      "tier": 3,
+      "queue": [
+        "S3",
+        "D2",
+        "S6",
+        "D9",
+        "C7",
+        "D5",
+        "S5",
+        "H4",
+        "C4"
+      ],
+      "previewNext": 2,
+      "example": [
+        1,
+        2,
+        3,
+        2,
+        1,
+        1,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "QF09",
+      "mode": "F",
+      "tier": 1,
+      "queue": [
+        "H2",
+        "D2",
+        "S5",
+        "D7",
+        "S4",
+        "D6",
+        "H9",
+        "C4",
+        "S6"
+      ],
+      "previewNext": 8,
+      "example": [
+        1,
+        3,
+        2,
+        1,
+        2,
+        1,
+        3,
+        3,
+        2
+      ]
+    },
+    {
+      "id": "QF10",
+      "mode": "F",
+      "tier": 2,
+      "queue": [
+        "S7",
+        "S4",
+        "D9",
+        "D3",
+        "S5",
+        "H2",
+        "C4",
+        "H4",
+        "H7"
+      ],
+      "previewNext": 4,
+      "example": [
+        2,
+        1,
+        1,
+        3,
+        3,
+        1,
+        2,
+        2,
+        3
+      ]
+    },
+    {
+      "id": "QU01",
+      "mode": "U",
+      "tier": 1,
+      "base": "S7",
+      "piles": [
+        [
+          "C6",
+          "D6"
+        ],
+        [
+          "C5",
+          "D7"
+        ],
+        [
+          "H5",
+          "S4"
+        ]
+      ],
+      "example": [
+        1,
+        3,
+        3,
+        2,
+        1,
+        2
+      ],
+      "solutions": 1
+    },
+    {
+      "id": "QU02",
+      "mode": "U",
+      "tier": 2,
+      "base": "C7",
+      "piles": [
+        [
+          "H8",
+          "H7",
+          "D10"
+        ],
+        [
+          "S8",
+          "D8",
+          "S9"
+        ],
+        [
+          "D7",
+          "S7",
+          "C8"
+        ]
+      ],
+      "example": [
+        1,
+        1,
+        2,
+        3,
+        2,
+        3,
+        3,
+        2,
+        1
+      ],
+      "solutions": 8
+    },
+    {
+      "id": "QU03",
+      "mode": "U",
+      "tier": 3,
+      "base": "S5",
+      "piles": [
+        [
+          "H4",
+          "C2",
+          "S8",
+          "S7"
+        ],
+        [
+          "C4",
+          "H5",
+          "C6",
+          "D7"
+        ],
+        [
+          "C5",
+          "H3",
+          "S3",
+          "D4"
+        ]
+      ],
+      "example": [
+        1,
+        3,
+        2,
+        3,
+        1,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      "solutions": 2
+    },
+    {
+      "id": "QU04",
+      "mode": "U",
+      "tier": 1,
+      "base": "D6",
+      "piles": [
+        [
+          "D9",
+          "C8"
+        ],
+        [
+          "S8",
+          "H9"
+        ],
+        [
+          "S7",
+          "H8"
+        ]
+      ],
+      "example": [
+        3,
+        2,
+        1,
+        1,
+        2,
+        3
+      ],
+      "solutions": 4
+    },
+    {
+      "id": "QU05",
+      "mode": "U",
+      "tier": 2,
+      "base": "C3",
+      "piles": [
+        [
+          "C4",
+          "H3",
+          "H5"
+        ],
+        [
+          "D5",
+          "S4",
+          "H6"
+        ],
+        [
+          "H2",
+          "D3",
+          "D4"
+        ]
+      ],
+      "example": [
+        1,
+        1,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        2
+      ],
+      "solutions": 6
+    },
+    {
+      "id": "QU06",
+      "mode": "U",
+      "tier": 3,
+      "base": "S3",
+      "piles": [
+        [
+          "C2",
+          "D1",
+          "H1",
+          "D2"
+        ],
+        [
+          "H2",
+          "D3",
+          "H3",
+          "H5"
+        ],
+        [
+          "S4",
+          "C4",
+          "H6",
+          "D5"
+        ]
+      ],
+      "example": [
+        1,
+        1,
+        2,
+        1,
+        1,
+        2,
+        3,
+        2,
+        3,
+        2,
+        3,
+        3
+      ],
+      "solutions": 1
+    },
+    {
+      "id": "QU07",
+      "mode": "U",
+      "tier": 2,
+      "base": "S2",
+      "piles": [
+        [
+          "C4",
+          "S6",
+          "D7"
+        ],
+        [
+          "C3",
+          "S3",
+          "D4"
+        ],
+        [
+          "H3",
+          "S4",
+          "D5"
+        ]
+      ],
+      "example": [
+        2,
+        1,
+        2,
+        2,
+        3,
+        3,
+        3,
+        1,
+        1
+      ],
+      "solutions": 4
+    },
+    {
+      "id": "QU08",
+      "mode": "U",
+      "tier": 3,
+      "base": "S2",
+      "piles": [
+        [
+          "C3",
+          "H5",
+          "C7",
+          "S6"
+        ],
+        [
+          "H2",
+          "H3",
+          "D1",
+          "C2"
+        ],
+        [
+          "S1",
+          "D2",
+          "S4",
+          "C6"
+        ]
+      ],
+      "example": [
+        3,
+        2,
+        2,
+        3,
+        2,
+        2,
+        1,
+        3,
+        1,
+        3,
+        1,
+        1
+      ],
+      "solutions": 1
+    },
+    {
+      "id": "QU09",
+      "mode": "U",
+      "tier": 1,
+      "base": "C3",
+      "piles": [
+        [
+          "C5",
+          "D4"
+        ],
+        [
+          "C4",
+          "S3"
+        ],
+        [
+          "S4",
+          "S5"
+        ]
+      ],
+      "example": [
+        2,
+        1,
+        1,
+        2,
+        3,
+        3
+      ],
+      "solutions": 8
+    },
+    {
+      "id": "QU10",
+      "mode": "U",
+      "tier": 2,
+      "base": "D3",
+      "piles": [
+        [
+          "C2",
+          "D7",
+          "H8"
+        ],
+        [
+          "S3",
+          "H4",
+          "D6"
+        ],
+        [
+          "S4",
+          "C5",
+          "S5"
+        ]
+      ],
+      "example": [
+        1,
+        2,
+        3,
+        3,
+        2,
+        3,
+        2,
+        1,
+        1
+      ],
+      "solutions": 1
+    },
+    {
+      "id": "QL01",
+      "mode": "L",
+      "tier": 1,
+      "rounds": [
+        {
+          "targets": [
+            "D2",
+            "S10",
+            "H3"
+          ],
+          "cards": [
+            "S3",
+            "C10",
+            "D1"
+          ],
+          "example": [
+            "S3",
+            "D1",
+            "C10"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "D3",
+            "D10",
+            "C5"
+          ],
+          "cards": [
+            "D9",
+            "H4",
+            "H5"
+          ],
+          "example": [
+            "H5",
+            "H4",
+            "D9"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "D3",
+            "H6",
+            "D1"
+          ],
+          "cards": [
+            "H1",
+            "D2",
+            "S9"
+          ],
+          "example": [
+            "S9",
+            "H1",
+            "D2"
+          ],
+          "winningOrders": 2
+        }
+      ]
+    },
+    {
+      "id": "QL02",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "D9",
+            "S10",
+            "D2"
+          ],
+          "cards": [
+            "C8",
+            "H10",
+            "S7"
+          ],
+          "example": [
+            "H10",
+            "S7",
+            "C8"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "D8",
+            "S7",
+            "S5"
+          ],
+          "cards": [
+            "D9",
+            "D1",
+            "D7"
+          ],
+          "example": [
+            "D9",
+            "D1",
+            "D7"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "C8",
+            "S4",
+            "H3"
+          ],
+          "cards": [
+            "S6",
+            "H1",
+            "C9"
+          ],
+          "example": [
+            "H1",
+            "S6",
+            "C9"
+          ],
+          "winningOrders": 4
+        }
+      ]
+    },
+    {
+      "id": "QL03",
+      "mode": "L",
+      "tier": 3,
+      "rounds": [
+        {
+          "targets": [
+            "D7",
+            "H3",
+            "D2"
+          ],
+          "cards": [
+            "C3",
+            "H1",
+            "C5"
+          ],
+          "example": [
+            "H1",
+            "C5",
+            "C3"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "H3",
+            "D7",
+            "H9"
+          ],
+          "cards": [
+            "S1",
+            "C4",
+            "C8"
+          ],
+          "example": [
+            "C4",
+            "C8",
+            "S1"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "H3",
+            "C6",
+            "H9"
+          ],
+          "cards": [
+            "H6",
+            "H8",
+            "C3"
+          ],
+          "example": [
+            "H6",
+            "H8",
+            "C3"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "QL04",
+      "mode": "L",
+      "tier": 1,
+      "rounds": [
+        {
+          "targets": [
+            "C3",
+            "S8",
+            "H7"
+          ],
+          "cards": [
+            "H3",
+            "C4",
+            "C9"
+          ],
+          "example": [
+            "C4",
+            "H3",
+            "C9"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "D9",
+            "C7",
+            "S2"
+          ],
+          "cards": [
+            "H3",
+            "C2",
+            "C10"
+          ],
+          "example": [
+            "C2",
+            "C10",
+            "H3"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "H10",
+            "C1",
+            "H5"
+          ],
+          "cards": [
+            "S2",
+            "C9",
+            "C4"
+          ],
+          "example": [
+            "S2",
+            "C4",
+            "C9"
+          ],
+          "winningOrders": 2
+        }
+      ]
+    },
+    {
+      "id": "QL05",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "D8",
+            "D1",
+            "H5"
+          ],
+          "cards": [
+            "D5",
+            "C1",
+            "C8"
+          ],
+          "example": [
+            "C1",
+            "D5",
+            "C8"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "C8",
+            "C10",
+            "H5"
+          ],
+          "cards": [
+            "S6",
+            "D4",
+            "S9"
+          ],
+          "example": [
+            "S9",
+            "D4",
+            "S6"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "S8",
+            "H2",
+            "D10"
+          ],
+          "cards": [
+            "C8",
+            "C1",
+            "H9"
+          ],
+          "example": [
+            "H9",
+            "C8",
+            "C1"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "QL06",
+      "mode": "L",
+      "tier": 3,
+      "rounds": [
+        {
+          "targets": [
+            "S9",
+            "S4",
+            "H7"
+          ],
+          "cards": [
+            "C1",
+            "H6",
+            "D8"
+          ],
+          "example": [
+            "C1",
+            "H6",
+            "D8"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "H7",
+            "H9",
+            "D2"
+          ],
+          "cards": [
+            "S1",
+            "S9",
+            "D7"
+          ],
+          "example": [
+            "S9",
+            "S1",
+            "D7"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "D7",
+            "H8",
+            "C5"
+          ],
+          "cards": [
+            "D1",
+            "D8",
+            "H6"
+          ],
+          "example": [
+            "D8",
+            "D1",
+            "H6"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "QL07",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "S4",
+            "C7",
+            "H8"
+          ],
+          "cards": [
+            "D8",
+            "D4",
+            "C5"
+          ],
+          "example": [
+            "C5",
+            "D8",
+            "D4"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "S4",
+            "S5",
+            "H10"
+          ],
+          "cards": [
+            "D9",
+            "D4",
+            "H7"
+          ],
+          "example": [
+            "H7",
+            "D9",
+            "D4"
+          ],
+          "winningOrders": 2
+        },
+        {
+          "targets": [
+            "C9",
+            "C5",
+            "S2"
+          ],
+          "cards": [
+            "S3",
+            "D2",
+            "S8"
+          ],
+          "example": [
+            "D2",
+            "S8",
+            "S3"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "QL08",
+      "mode": "L",
+      "tier": 3,
+      "rounds": [
+        {
+          "targets": [
+            "H2",
+            "C6",
+            "D10"
+          ],
+          "cards": [
+            "S10",
+            "H3",
+            "C1"
+          ],
+          "example": [
+            "H3",
+            "S10",
+            "C1"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "D10",
+            "S5",
+            "S2"
+          ],
+          "cards": [
+            "D1",
+            "H4",
+            "H7"
+          ],
+          "example": [
+            "D1",
+            "H7",
+            "H4"
+          ],
+          "winningOrders": 1
+        },
+        {
+          "targets": [
+            "H10",
+            "S2",
+            "H6"
+          ],
+          "cards": [
+            "D6",
+            "D2",
+            "S8"
+          ],
+          "example": [
+            "D2",
+            "D6",
+            "S8"
+          ],
+          "winningOrders": 1
+        }
+      ]
+    },
+    {
+      "id": "QL09",
+      "mode": "L",
+      "tier": 1,
+      "rounds": [
+        {
+          "targets": [
+            "C1",
+            "H4",
+            "S9"
+          ],
+          "cards": [
+            "D3",
+            "C5",
+            "S7"
+          ],
+          "example": [
+            "S7",
+            "C5",
+            "D3"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "D10",
+            "S5",
+            "C2"
+          ],
+          "cards": [
+            "D5",
+            "H7",
+            "C10"
+          ],
+          "example": [
+            "H7",
+            "C10",
+            "D5"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "C5",
+            "S2",
+            "C1"
+          ],
+          "cards": [
+            "S9",
+            "S5",
+            "H1"
+          ],
+          "example": [
+            "S9",
+            "S5",
+            "H1"
+          ],
+          "winningOrders": 4
+        }
+      ]
+    },
+    {
+      "id": "QL10",
+      "mode": "L",
+      "tier": 2,
+      "rounds": [
+        {
+          "targets": [
+            "S1",
+            "C8",
+            "D3"
+          ],
+          "cards": [
+            "H9",
+            "H7",
+            "D1"
+          ],
+          "example": [
+            "H9",
+            "D1",
+            "H7"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "C4",
+            "H7",
+            "S1"
+          ],
+          "cards": [
+            "H2",
+            "S4",
+            "S9"
+          ],
+          "example": [
+            "S9",
+            "S4",
+            "H2"
+          ],
+          "winningOrders": 4
+        },
+        {
+          "targets": [
+            "H5",
+            "C10",
+            "C8"
+          ],
+          "cards": [
+            "H7",
+            "D10",
+            "H9"
+          ],
+          "example": [
+            "H9",
+            "H7",
+            "D10"
+          ],
+          "winningOrders": 4
+        }
+      ]
+    },
+    {
+      "id": "QH01",
+      "mode": "H",
+      "tier": 1,
+      "cards": [
+        "H7",
+        "S2",
+        "D9",
+        "C5"
+      ],
+      "target": "H7",
+      "questions": [
+        "middle",
+        "diamonds",
+        "atLeast8",
+        "atLeast4",
+        "atLeast6"
+      ],
+      "example": [
+        "atLeast4",
+        "atLeast6",
+        "middle"
+      ],
+      "answers": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "QH02",
+      "mode": "H",
+      "tier": 2,
+      "cards": [
+        "D5",
+        "D10",
+        "D2",
+        "H9",
+        "C4",
+        "C2"
+      ],
+      "target": "D10",
+      "questions": [
+        "atLeast8",
+        "atLeast4",
+        "hearts",
+        "diamonds",
+        "atLeast6"
+      ],
+      "example": [
+        "atLeast6",
+        "diamonds",
+        "atLeast4"
+      ],
+      "answers": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "QH03",
+      "mode": "H",
+      "tier": 3,
+      "cards": [
+        "C1",
+        "D10",
+        "C9",
+        "H3",
+        "H6",
+        "H9",
+        "H8",
+        "C2"
+      ],
+      "target": "H8",
+      "questions": [
+        "middle",
+        "atLeast8",
+        "even",
+        "diamonds",
+        "hearts"
+      ],
+      "example": [
+        "atLeast8",
+        "even",
+        "hearts"
+      ],
+      "answers": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "QH04",
+      "mode": "H",
+      "tier": 1,
+      "cards": [
+        "D4",
+        "S10",
+        "C9",
+        "H7"
+      ],
+      "target": "S10",
+      "questions": [
+        "atLeast8",
+        "hearts",
+        "clubs",
+        "spades",
+        "red"
+      ],
+      "example": [
+        "hearts",
+        "spades",
+        "red"
+      ],
+      "answers": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "QH05",
+      "mode": "H",
+      "tier": 2,
+      "cards": [
+        "D8",
+        "C7",
+        "D1",
+        "C4",
+        "S1",
+        "H4"
+      ],
+      "target": "D1",
+      "questions": [
+        "atLeast4",
+        "red",
+        "hearts",
+        "atLeast6",
+        "even"
+      ],
+      "example": [
+        "atLeast6",
+        "red",
+        "atLeast4"
+      ],
+      "answers": [
+        false,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "QH06",
+      "mode": "H",
+      "tier": 3,
+      "cards": [
+        "D5",
+        "H10",
+        "C4",
+        "D2",
+        "S8",
+        "H6",
+        "C3",
+        "S6"
+      ],
+      "target": "S6",
+      "questions": [
+        "atLeast6",
+        "red",
+        "atLeast4",
+        "middle",
+        "clubs"
+      ],
+      "example": [
+        "atLeast6",
+        "middle",
+        "red"
+      ],
+      "answers": [
+        true,
+        true,
+        false
+      ]
+    },
+    {
+      "id": "QH07",
+      "mode": "H",
+      "tier": 2,
+      "cards": [
+        "C4",
+        "D2",
+        "S3",
+        "H1",
+        "D9",
+        "S7"
+      ],
+      "target": "H1",
+      "questions": [
+        "atLeast8",
+        "middle",
+        "spades",
+        "atLeast4",
+        "diamonds"
+      ],
+      "example": [
+        "spades",
+        "diamonds",
+        "atLeast4"
+      ],
+      "answers": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "QH08",
+      "mode": "H",
+      "tier": 3,
+      "cards": [
+        "C6",
+        "D5",
+        "H3",
+        "C9",
+        "C3",
+        "D8",
+        "H6",
+        "C5"
+      ],
+      "target": "C5",
+      "questions": [
+        "red",
+        "atLeast4",
+        "atLeast6",
+        "atLeast8",
+        "middle"
+      ],
+      "example": [
+        "middle",
+        "red",
+        "atLeast6"
+      ],
+      "answers": [
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "QH09",
+      "mode": "H",
+      "tier": 1,
+      "cards": [
+        "D10",
+        "H5",
+        "S6",
+        "S10"
+      ],
+      "target": "D10",
+      "questions": [
+        "middle",
+        "spades",
+        "hearts",
+        "diamonds",
+        "even"
+      ],
+      "example": [
+        "spades",
+        "middle",
+        "hearts"
+      ],
+      "answers": [
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "id": "QH10",
+      "mode": "H",
+      "tier": 2,
+      "cards": [
+        "H9",
+        "D5",
+        "C7",
+        "C3",
+        "H2",
+        "C6"
+      ],
+      "target": "C6",
+      "questions": [
+        "clubs",
+        "atLeast6",
+        "hearts",
+        "middle",
+        "even"
+      ],
+      "example": [
+        "middle",
+        "even",
+        "atLeast6"
+      ],
+      "answers": [
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "id": "QW01",
+      "mode": "W",
+      "tier": 1,
+      "top": [
+        "C6",
+        "C10",
+        "D10"
+      ],
+      "bottom": [
+        "S10",
+        "S7",
+        "S2"
+      ],
+      "example": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "QW02",
+      "mode": "W",
+      "tier": 2,
+      "top": [
+        "S1",
+        "C3",
+        "D1"
+      ],
+      "bottom": [
+        "S5",
+        "H1",
+        "S7"
+      ],
+      "example": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "QW03",
+      "mode": "W",
+      "tier": 3,
+      "top": [
+        "D5",
+        "C3",
+        "H3"
+      ],
+      "bottom": [
+        "H9",
+        "D3",
+        "S1"
+      ],
+      "example": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "QW04",
+      "mode": "W",
+      "tier": 1,
+      "top": [
+        "S8",
+        "H1",
+        "D8"
+      ],
+      "bottom": [
+        "H7",
+        "C8",
+        "S7"
+      ],
+      "example": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "QW05",
+      "mode": "W",
+      "tier": 2,
+      "top": [
+        "C9",
+        "S6",
+        "C8"
+      ],
+      "bottom": [
+        "C4",
+        "D5",
+        "C10"
+      ],
+      "example": [
+        2,
+        3
+      ]
+    },
+    {
+      "id": "QW06",
+      "mode": "W",
+      "tier": 3,
+      "top": [
+        "S6",
+        "H6",
+        "S4"
+      ],
+      "bottom": [
+        "C8",
+        "C3",
+        "C6"
+      ],
+      "example": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "QW07",
+      "mode": "W",
+      "tier": 2,
+      "top": [
+        "D9",
+        "H9",
+        "S4"
+      ],
+      "bottom": [
+        "S1",
+        "C9",
+        "H10"
+      ],
+      "example": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "QW08",
+      "mode": "W",
+      "tier": 3,
+      "top": [
+        "C3",
+        "S8",
+        "C8"
+      ],
+      "bottom": [
+        "D2",
+        "C10",
+        "D8"
+      ],
+      "example": [
+        1,
+        3
+      ]
+    },
+    {
+      "id": "QW09",
+      "mode": "W",
+      "tier": 1,
+      "top": [
+        "H6",
+        "S6",
+        "H3"
+      ],
+      "bottom": [
+        "C3",
+        "D6",
+        "C9"
+      ],
+      "example": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "QW10",
+      "mode": "W",
+      "tier": 2,
+      "top": [
+        "C6",
+        "C4",
+        "S6"
+      ],
+      "bottom": [
+        "H7",
+        "D6",
+        "H4"
+      ],
+      "example": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "QT01",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "H8",
+        "C2",
+        "D10",
+        "S6",
+        "D2",
+        "H2",
+        "C7",
+        "C5",
+        "S2"
+      ],
+      "targets": [
+        "S3",
+        "H4",
+        "S5"
+      ],
+      "example": [
+        [
+          "H2",
+          "C2",
+          "D2"
+        ],
+        [
+          "S2",
+          "S6",
+          "C7"
+        ],
+        [
+          "C5",
+          "D10",
+          "H8"
+        ]
+      ],
+      "validTriples": 4,
+      "partialGroups": 8,
+      "solutions": 8
+    },
+    {
+      "id": "QT02",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "S7",
+        "S9",
+        "S8",
+        "D7",
+        "H10",
+        "D8",
+        "D2",
+        "S6",
+        "D3"
+      ],
+      "targets": [
+        "H4",
+        "H6",
+        "H5"
+      ],
+      "example": [
+        [
+          "S6",
+          "S7",
+          "S8"
+        ],
+        [
+          "H10",
+          "D2",
+          "D3"
+        ],
+        [
+          "D8",
+          "D7",
+          "S9"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 3,
+      "solutions": 2
+    },
+    {
+      "id": "QT03",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "C1",
+        "D8",
+        "D7",
+        "D3",
+        "D9",
+        "C5",
+        "C7",
+        "C3",
+        "D10"
+      ],
+      "targets": [
+        "S1",
+        "H2",
+        "H1"
+      ],
+      "example": [
+        [
+          "D8",
+          "D9",
+          "D10"
+        ],
+        [
+          "C1",
+          "C7",
+          "D7"
+        ],
+        [
+          "D3",
+          "C3",
+          "C5"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 7,
+      "solutions": 1
+    },
+    {
+      "id": "QT04",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "C1",
+        "D4",
+        "H1",
+        "H9",
+        "C7",
+        "D1",
+        "S2",
+        "C9",
+        "S6"
+      ],
+      "targets": [
+        "H6",
+        "S5",
+        "H2"
+      ],
+      "example": [
+        [
+          "H1",
+          "C1",
+          "D1"
+        ],
+        [
+          "S2",
+          "S6",
+          "C7"
+        ],
+        [
+          "H9",
+          "C9",
+          "D4"
+        ]
+      ],
+      "validTriples": 1,
+      "partialGroups": 3,
+      "solutions": 3
+    },
+    {
+      "id": "QT05",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "D7",
+        "C7",
+        "S1",
+        "S7",
+        "S9",
+        "D5",
+        "C6",
+        "H2",
+        "H7"
+      ],
+      "targets": [
+        "C3",
+        "H5",
+        "D1"
+      ],
+      "example": [
+        [
+          "H7",
+          "C7",
+          "D7"
+        ],
+        [
+          "S1",
+          "S9",
+          "D5"
+        ],
+        [
+          "C6",
+          "S7",
+          "H2"
+        ]
+      ],
+      "validTriples": 4,
+      "partialGroups": 8,
+      "solutions": 4
+    },
+    {
+      "id": "QT06",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "D5",
+        "C2",
+        "C1",
+        "S10",
+        "H2",
+        "D3",
+        "C3",
+        "D4",
+        "D8"
+      ],
+      "targets": [
+        "S3",
+        "H9",
+        "S2"
+      ],
+      "example": [
+        [
+          "C1",
+          "C2",
+          "C3"
+        ],
+        [
+          "H2",
+          "D5",
+          "D8"
+        ],
+        [
+          "D4",
+          "S10",
+          "D3"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 5,
+      "solutions": 1
+    },
+    {
+      "id": "QT07",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "D3",
+        "H6",
+        "S3",
+        "S4",
+        "D2",
+        "D7",
+        "D4",
+        "C4",
+        "H3"
+      ],
+      "targets": [
+        "H1",
+        "H5",
+        "C1"
+      ],
+      "example": [
+        [
+          "S3",
+          "H3",
+          "D3"
+        ],
+        [
+          "S4",
+          "D4",
+          "D7"
+        ],
+        [
+          "D2",
+          "H6",
+          "C4"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 6,
+      "solutions": 4
+    },
+    {
+      "id": "QT08",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "H6",
+        "H4",
+        "H7",
+        "C6",
+        "H8",
+        "C2",
+        "S2",
+        "H9",
+        "D5"
+      ],
+      "targets": [
+        "S6",
+        "C1",
+        "H1"
+      ],
+      "example": [
+        [
+          "H6",
+          "H7",
+          "H8"
+        ],
+        [
+          "H4",
+          "C6",
+          "D5"
+        ],
+        [
+          "H9",
+          "C2",
+          "S2"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 5,
+      "solutions": 1
+    },
+    {
+      "id": "QT09",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "H5",
+        "S5",
+        "D4",
+        "D9",
+        "H6",
+        "S2",
+        "H4",
+        "H2",
+        "D7"
+      ],
+      "targets": [
+        "C6",
+        "S1",
+        "H1"
+      ],
+      "example": [
+        [
+          "H4",
+          "H5",
+          "H6"
+        ],
+        [
+          "S2",
+          "D4",
+          "D9"
+        ],
+        [
+          "D7",
+          "H2",
+          "S5"
+        ]
+      ],
+      "validTriples": 1,
+      "partialGroups": 2,
+      "solutions": 2
+    },
+    {
+      "id": "QT10",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "S5",
+        "D2",
+        "D4",
+        "H5",
+        "D1",
+        "D5",
+        "D8",
+        "H9",
+        "D3"
+      ],
+      "targets": [
+        "C3",
+        "H4",
+        "S1"
+      ],
+      "example": [
+        [
+          "D2",
+          "D3",
+          "D4"
+        ],
+        [
+          "H5",
+          "H9",
+          "D1"
+        ],
+        [
+          "D5",
+          "D8",
+          "S5"
+        ]
+      ],
+      "validTriples": 4,
+      "partialGroups": 11,
+      "solutions": 6
+    },
+    {
+      "id": "QT11",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "C9",
+        "H9",
+        "H1",
+        "H2",
+        "C8",
+        "C10",
+        "C4",
+        "H3",
+        "S9"
+      ],
+      "targets": [
+        "D1",
+        "S1",
+        "S2"
+      ],
+      "example": [
+        [
+          "S9",
+          "H9",
+          "C9"
+        ],
+        [
+          "H1",
+          "C4",
+          "C10"
+        ],
+        [
+          "C8",
+          "H2",
+          "H3"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 5,
+      "solutions": 1
+    },
+    {
+      "id": "QT12",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "D3",
+        "H6",
+        "C5",
+        "C6",
+        "S4",
+        "D6",
+        "S5",
+        "D5",
+        "H7"
+      ],
+      "targets": [
+        "C1",
+        "H3",
+        "D1"
+      ],
+      "example": [
+        [
+          "S5",
+          "C5",
+          "D5"
+        ],
+        [
+          "H6",
+          "C6",
+          "D3"
+        ],
+        [
+          "S4",
+          "D6",
+          "H7"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 7,
+      "solutions": 7
+    },
+    {
+      "id": "QT13",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "S5",
+        "D6",
+        "D5",
+        "D7",
+        "D8",
+        "S1",
+        "H6",
+        "C6",
+        "C4"
+      ],
+      "targets": [
+        "D4",
+        "C2",
+        "S4"
+      ],
+      "example": [
+        [
+          "D5",
+          "D6",
+          "D7"
+        ],
+        [
+          "S1",
+          "H6",
+          "D8"
+        ],
+        [
+          "C6",
+          "C4",
+          "S5"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 8,
+      "solutions": 2
+    },
+    {
+      "id": "QT14",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "C7",
+        "H7",
+        "C10",
+        "D2",
+        "S10",
+        "C9",
+        "C1",
+        "C8",
+        "H3"
+      ],
+      "targets": [
+        "H5",
+        "S1",
+        "H1"
+      ],
+      "example": [
+        [
+          "C8",
+          "C9",
+          "C10"
+        ],
+        [
+          "H7",
+          "C1",
+          "C7"
+        ],
+        [
+          "S10",
+          "D2",
+          "H3"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 4,
+      "solutions": 1
+    },
+    {
+      "id": "QT15",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "H9",
+        "H4",
+        "H3",
+        "H5",
+        "H6",
+        "H8",
+        "S6",
+        "C1",
+        "D6"
+      ],
+      "targets": [
+        "S1",
+        "C5",
+        "H2"
+      ],
+      "example": [
+        [
+          "S6",
+          "H6",
+          "D6"
+        ],
+        [
+          "H5",
+          "H9",
+          "C1"
+        ],
+        [
+          "H3",
+          "H8",
+          "H4"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 8,
+      "solutions": 6
+    },
+    {
+      "id": "QT16",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "H5",
+        "S6",
+        "D5",
+        "D3",
+        "S7",
+        "S4",
+        "H7",
+        "D7",
+        "D4"
+      ],
+      "targets": [
+        "C1",
+        "C5",
+        "H6"
+      ],
+      "example": [
+        [
+          "D3",
+          "D4",
+          "D5"
+        ],
+        [
+          "S4",
+          "S6",
+          "H5"
+        ],
+        [
+          "D7",
+          "S7",
+          "H7"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 5,
+      "solutions": 1
+    },
+    {
+      "id": "QT17",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "S10",
+        "C8",
+        "C10",
+        "D10",
+        "S2",
+        "H1",
+        "S4",
+        "C7",
+        "H10"
+      ],
+      "targets": [
+        "S3",
+        "D1",
+        "H5"
+      ],
+      "example": [
+        [
+          "S10",
+          "H10",
+          "D10"
+        ],
+        [
+          "S4",
+          "H1",
+          "C10"
+        ],
+        [
+          "C7",
+          "S2",
+          "C8"
+        ]
+      ],
+      "validTriples": 4,
+      "partialGroups": 4,
+      "solutions": 4
+    },
+    {
+      "id": "QT18",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "C6",
+        "C7",
+        "S10",
+        "D9",
+        "C8",
+        "C5",
+        "H7",
+        "D1",
+        "C3"
+      ],
+      "targets": [
+        "S2",
+        "C1",
+        "S1"
+      ],
+      "example": [
+        [
+          "C6",
+          "C7",
+          "C8"
+        ],
+        [
+          "C5",
+          "D1",
+          "D9"
+        ],
+        [
+          "S10",
+          "C3",
+          "H7"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 2,
+      "solutions": 1
+    },
+    {
+      "id": "QT19",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "D3",
+        "S9",
+        "D5",
+        "S3",
+        "D4",
+        "S7",
+        "C6",
+        "S2",
+        "S1"
+      ],
+      "targets": [
+        "D2",
+        "S6",
+        "C7"
+      ],
+      "example": [
+        [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        [
+          "C6",
+          "D4",
+          "D5"
+        ],
+        [
+          "D3",
+          "S7",
+          "S9"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 3,
+      "solutions": 1
+    },
+    {
+      "id": "QT20",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "S5",
+        "D8",
+        "S6",
+        "C4",
+        "D5",
+        "H5",
+        "C6",
+        "S9",
+        "C5"
+      ],
+      "targets": [
+        "H6",
+        "H1",
+        "S1"
+      ],
+      "example": [
+        [
+          "S5",
+          "H5",
+          "D5"
+        ],
+        [
+          "S6",
+          "C4",
+          "C5"
+        ],
+        [
+          "S9",
+          "D8",
+          "C6"
+        ]
+      ],
+      "validTriples": 5,
+      "partialGroups": 9,
+      "solutions": 9
+    },
+    {
+      "id": "QT21",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "H9",
+        "C3",
+        "D3",
+        "D2",
+        "D1",
+        "C1",
+        "H4",
+        "C8",
+        "H1"
+      ],
+      "targets": [
+        "S3",
+        "S1",
+        "D6"
+      ],
+      "example": [
+        [
+          "H1",
+          "C1",
+          "D1"
+        ],
+        [
+          "H9",
+          "C3",
+          "D3"
+        ],
+        [
+          "H4",
+          "D2",
+          "C8"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 5,
+      "solutions": 1
+    },
+    {
+      "id": "QT22",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "S1",
+        "H9",
+        "D8",
+        "S2",
+        "C3",
+        "C4",
+        "D4",
+        "H6",
+        "S3"
+      ],
+      "targets": [
+        "D2",
+        "H3",
+        "H1"
+      ],
+      "example": [
+        [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        [
+          "C3",
+          "C4",
+          "D8"
+        ],
+        [
+          "D4",
+          "H6",
+          "H9"
+        ]
+      ],
+      "validTriples": 1,
+      "partialGroups": 2,
+      "solutions": 2
+    },
+    {
+      "id": "QT23",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "S6",
+        "H7",
+        "H2",
+        "H5",
+        "S3",
+        "D8",
+        "H6",
+        "S2",
+        "S4"
+      ],
+      "targets": [
+        "D6",
+        "C2",
+        "D1"
+      ],
+      "example": [
+        [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        [
+          "H2",
+          "H6",
+          "H7"
+        ],
+        [
+          "D8",
+          "S6",
+          "H5"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 4,
+      "solutions": 3
+    },
+    {
+      "id": "QT24",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "H10",
+        "S4",
+        "S5",
+        "S3",
+        "C2",
+        "S2",
+        "D4",
+        "H7",
+        "S6"
+      ],
+      "targets": [
+        "D2",
+        "C3",
+        "S7"
+      ],
+      "example": [
+        [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        [
+          "S6",
+          "H7",
+          "C2"
+        ],
+        [
+          "S5",
+          "D4",
+          "H10"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 6,
+      "solutions": 1
+    },
+    {
+      "id": "QT25",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "S7",
+        "S6",
+        "D4",
+        "H4",
+        "D9",
+        "S5",
+        "C3",
+        "S4",
+        "C2"
+      ],
+      "targets": [
+        "H5",
+        "S2",
+        "D2"
+      ],
+      "example": [
+        [
+          "S4",
+          "S5",
+          "S6"
+        ],
+        [
+          "C2",
+          "D4",
+          "D9"
+        ],
+        [
+          "S7",
+          "C3",
+          "H4"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 8,
+      "solutions": 3
+    },
+    {
+      "id": "QT26",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "S4",
+        "D6",
+        "D9",
+        "C3",
+        "D7",
+        "C2",
+        "C4",
+        "S7",
+        "D8"
+      ],
+      "targets": [
+        "H1",
+        "H4",
+        "S2"
+      ],
+      "example": [
+        [
+          "D7",
+          "D8",
+          "D9"
+        ],
+        [
+          "S4",
+          "S7",
+          "C4"
+        ],
+        [
+          "C2",
+          "D6",
+          "C3"
+        ]
+      ],
+      "validTriples": 3,
+      "partialGroups": 5,
+      "solutions": 4
+    },
+    {
+      "id": "QT27",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "D5",
+        "D8",
+        "H6",
+        "H7",
+        "H8",
+        "S2",
+        "C4",
+        "D2",
+        "C2"
+      ],
+      "targets": [
+        "S5",
+        "C6",
+        "H1"
+      ],
+      "example": [
+        [
+          "S2",
+          "C2",
+          "D2"
+        ],
+        [
+          "H6",
+          "C4",
+          "D5"
+        ],
+        [
+          "H8",
+          "D8",
+          "H7"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 4,
+      "solutions": 1
+    },
+    {
+      "id": "QT28",
+      "mode": "T",
+      "tier": 2,
+      "cards": [
+        "S2",
+        "S9",
+        "S3",
+        "H6",
+        "H4",
+        "H5",
+        "D5",
+        "S1",
+        "C10"
+      ],
+      "targets": [
+        "D1",
+        "H3",
+        "C1"
+      ],
+      "example": [
+        [
+          "H4",
+          "H5",
+          "H6"
+        ],
+        [
+          "S1",
+          "S9",
+          "D5"
+        ],
+        [
+          "S3",
+          "C10",
+          "S2"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 4,
+      "solutions": 3
+    },
+    {
+      "id": "QT29",
+      "mode": "T",
+      "tier": 3,
+      "cards": [
+        "S3",
+        "S10",
+        "H2",
+        "D2",
+        "H6",
+        "S4",
+        "D6",
+        "S2",
+        "H5"
+      ],
+      "targets": [
+        "C3",
+        "C9",
+        "D3"
+      ],
+      "example": [
+        [
+          "S2",
+          "H2",
+          "D2"
+        ],
+        [
+          "S3",
+          "H6",
+          "D6"
+        ],
+        [
+          "H5",
+          "S10",
+          "S4"
+        ]
+      ],
+      "validTriples": 2,
+      "partialGroups": 3,
+      "solutions": 1
+    },
+    {
+      "id": "QT30",
+      "mode": "T",
+      "tier": 1,
+      "cards": [
+        "D4",
+        "C5",
+        "C6",
+        "H6",
+        "C4",
+        "H4",
+        "H7",
+        "D8",
+        "S4"
+      ],
+      "targets": [
+        "D1",
+        "C2",
+        "D3"
+      ],
+      "example": [
+        [
+          "S4",
+          "C4",
+          "D4"
+        ],
+        [
+          "H4",
+          "H6",
+          "C5"
+        ],
+        [
+          "D8",
+          "H7",
+          "C6"
+        ]
+      ],
+      "validTriples": 5,
+      "partialGroups": 11,
+      "solutions": 11
+    }
+  ],
+  "dailyCycle": [
+    [
+      "QM01",
+      "QL01",
+      "QT01"
+    ],
+    [
+      "QF01",
+      "QH01",
+      "QT02"
+    ],
+    [
+      "QU01",
+      "QW01",
+      "QT03"
+    ],
+    [
+      "QM02",
+      "QL02",
+      "QT04"
+    ],
+    [
+      "QF02",
+      "QH02",
+      "QT05"
+    ],
+    [
+      "QU02",
+      "QW02",
+      "QT06"
+    ],
+    [
+      "QM03",
+      "QL03",
+      "QT07"
+    ],
+    [
+      "QF03",
+      "QH03",
+      "QT08"
+    ],
+    [
+      "QU03",
+      "QW03",
+      "QT09"
+    ],
+    [
+      "QM04",
+      "QL04",
+      "QT10"
+    ],
+    [
+      "QF04",
+      "QH04",
+      "QT11"
+    ],
+    [
+      "QU04",
+      "QW04",
+      "QT12"
+    ],
+    [
+      "QM05",
+      "QL05",
+      "QT13"
+    ],
+    [
+      "QF05",
+      "QH05",
+      "QT14"
+    ],
+    [
+      "QU05",
+      "QW05",
+      "QT15"
+    ],
+    [
+      "QM06",
+      "QL06",
+      "QT16"
+    ],
+    [
+      "QF06",
+      "QH06",
+      "QT17"
+    ],
+    [
+      "QU06",
+      "QW06",
+      "QT18"
+    ],
+    [
+      "QM07",
+      "QL07",
+      "QT19"
+    ],
+    [
+      "QF07",
+      "QH07",
+      "QT20"
+    ],
+    [
+      "QU07",
+      "QW07",
+      "QT21"
+    ],
+    [
+      "QM08",
+      "QL08",
+      "QT22"
+    ],
+    [
+      "QF08",
+      "QH08",
+      "QT23"
+    ],
+    [
+      "QU08",
+      "QW08",
+      "QT24"
+    ],
+    [
+      "QM09",
+      "QL09",
+      "QT25"
+    ],
+    [
+      "QF09",
+      "QH09",
+      "QT26"
+    ],
+    [
+      "QU09",
+      "QW09",
+      "QT27"
+    ],
+    [
+      "QM10",
+      "QL10",
+      "QT28"
+    ],
+    [
+      "QF10",
+      "QH10",
+      "QT29"
+    ],
+    [
+      "QU10",
+      "QW10",
+      "QT30"
+    ]
+  ]
+}

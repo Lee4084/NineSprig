@@ -1,0 +1,25 @@
+# Per-user Xcode settings
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Build and test output
+DerivedData/
+build/
+*.xcresult
+*.xcarchive
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# Local signing and configuration
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.cer
+*.pem
+.env
+.env.*
+.DS_Store
